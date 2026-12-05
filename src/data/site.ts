@@ -4,10 +4,11 @@ export const contact = {
   phoneHref: 'tel:+19199247608',
 };
 
-/** Public profiles, used for schema.org sameAs. Add LinkedIn here once the Page exists. */
+/** Public profiles, used for schema.org sameAs. */
 export const social = [
   'https://www.facebook.com/p/Hazirminds-Ai-61594791267025/',
   'https://www.linkedin.com/company/hazirminds/',
+  'https://www.instagram.com/hazirminds.ai/',
 ] as const;
 
 /** Mirrors the Google Business Profile service areas (no public street address). */

@@ -1,4 +1,14 @@
-<div data-dc="BookingForm" class="dc-mount"></div>
+---
+/* The children of the mount are what crawlers and no-JavaScript visitors get; the script replaces them. */
+import { contact } from '../../data/site';
+---
+<div data-dc="BookingForm" class="dc-mount">
+  <div class="container">
+    <h1>Book a Discovery Call</h1>
+    <p>Not sure where AI fits into your business yet? That's exactly what the first conversation is for. It's a 15-minute call.</p>
+    <p>If the form does not load, email <a href={`mailto:${contact.email}`}>{contact.email}</a> or call <a href={contact.phoneHref}>{contact.phone}</a>.</p>
+  </div>
+</div>
 <script>
   import tpl from './templates/BookingForm.html?raw';
   import Logic from './logic/BookingForm.js';

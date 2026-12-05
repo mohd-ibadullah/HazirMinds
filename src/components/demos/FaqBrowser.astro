@@ -1,4 +1,15 @@
-<div data-dc="FaqBrowser" class="dc-mount"></div>
+---
+/* The children of the mount are what crawlers and no-JavaScript visitors get; the script replaces them. */
+import { FAQ_ITEMS } from './logic/FaqBrowser.js';
+---
+<div data-dc="FaqBrowser" class="dc-mount">
+  <div class="container section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">FAQ</span></nav>
+    <h1>Questions, answered</h1>
+    <p>Straight answers about how the AI stays under your control, what it costs, and how your data is protected.</p>
+    {FAQ_ITEMS.map(([, q, a]) => (<details><summary>{q}</summary><p set:html={a} /></details>))}
+  </div>
+</div>
 <script>
   import tpl from './templates/FaqBrowser.html?raw';
   import Logic from './logic/FaqBrowser.js';

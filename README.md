@@ -60,6 +60,10 @@ Brand green (`--green`) stays for buttons, links, focus rings and selected state
 | /masjids, /masjids/faq | Masjids and Islamic centers |
 | /privacy, /terms, /ai-disclosure, /accessibility, /free-website-terms | Legal |
 
+## Search data
+
+After editing pages, run `npm run lastmod` to refresh the sitemap dates. FAQ and breadcrumb structured data are generated from the page HTML at build time.
+
 ## Deploy
 
 The site is hosted on Vercel. Pushing to `main` deploys it to https://hazirminds.ai.

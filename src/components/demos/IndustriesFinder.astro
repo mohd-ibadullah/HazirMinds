@@ -1,4 +1,18 @@
-<div data-dc="IndustriesFinder" class="dc-mount"></div>
+---
+/* The children of the mount are what crawlers and no-JavaScript visitors get; the script replaces them. */
+import Logic from './logic/IndustriesFinder.js';
+const { results, signals } = new Logic({}).renderVals();
+---
+<div data-dc="IndustriesFinder" class="dc-mount">
+  <div class="container section">
+    <nav aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">Industries</span></nav>
+    <h1>Businesses of every size, in every industry</h1>
+    <p>There's no single niche. What the businesses we work with share is how they make money: calls, bookings and fast replies.</p>
+    <ul>{results.map((r) => (<li><b>{r.name}</b>: {r.segs.map((s) => s.label).join(', ')}</li>))}</ul>
+    <h2>Common problems we solve</h2>
+    <ul>{signals.map((s) => (<li>{s.label}: <a href={s.href}>{s.service}</a></li>))}</ul>
+  </div>
+</div>
 <script>
   import tpl from './templates/IndustriesFinder.html?raw';
   import Logic from './logic/IndustriesFinder.js';
