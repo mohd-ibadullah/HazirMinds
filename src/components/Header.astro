@@ -144,6 +144,17 @@ const book = primaryHref;
   megaBtn.addEventListener('click', () => setMega(mega.hidden));
   document.querySelector('[data-mega-close]')!.addEventListener('click', () => { setMega(false); megaBtn.focus(); });
   document.addEventListener('click', (e) => { if (!mega.hidden && !header.contains(e.target as Node)) setMega(false); });
+  /* The menu sits after the header bar in the DOM, so route Tab to keep it next to its button. */
+  header.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab' || mega.hidden) return;
+    const items = [...mega.querySelectorAll<HTMLElement>('a,button')];
+    const at = document.activeElement;
+    let to: HTMLElement | null = null;
+    if (at === megaBtn && !e.shiftKey) to = items[0];
+    else if (at === items[0] && e.shiftKey) to = megaBtn;
+    else if (at === items[items.length - 1] && !e.shiftKey) { to = megaBtn.nextElementSibling as HTMLElement; setMega(false); }
+    if (to) { e.preventDefault(); to.focus(); }
+  });
   openBtn.addEventListener('click', () => setMobile(true));
   closeBtn.addEventListener('click', () => setMobile(false));
   document.addEventListener('keydown', (e) => {
