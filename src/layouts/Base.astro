@@ -67,6 +67,14 @@ const businessSchema = {
     <!-- Vercel Web Analytics (cookieless) -->
     <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script is:inline defer src="/_vercel/insights/script.js"></script>
+    <!-- Google Analytics 4. Advertising features stay off; update /privacy if this changes. -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-2JQ3TH9ZV5"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-2JQ3TH9ZV5', { allow_google_signals: false, allow_ad_personalization_signals: false });
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
