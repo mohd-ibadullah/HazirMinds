@@ -9,7 +9,7 @@
 - [Automated Communications](https://hazirminds.ai/automated-communications): confirmations, reminders and follow-ups that run through workflows you approve.
 - [Client Pipeline & Dashboard](https://hazirminds.ai/client-pipeline-dashboard): a CRM pipeline and one dashboard for leads, calls, deals and client activity.
 - [Secure, Managed Infrastructure](https://hazirminds.ai/managed-infrastructure): an isolated, encrypted environment per client with monitoring, backups and maintenance, on managed AWS in the US or on the client's own server.
-- [Custom Integrations & Software](https://hazirminds.ai/custom-integrations-software) and [Custom Websites & Mobile Apps](https://hazirminds.ai/custom-websites-mobile-apps): scoped and quoted per project.
+- [Custom Integrations & Software](https://hazirminds.ai/custom-integrations-software) and [Custom Websites & Mobile Apps](https://hazirminds.ai/custom-websites-mobile-apps): scoped and quoted per project. Custom work includes AI agents for multi-step tasks, with human approval for consequential actions.
 
 ## How it works
 
