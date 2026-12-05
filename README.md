@@ -16,17 +16,6 @@ npm run build      # static output in ./dist
 npm run preview    # serve ./dist locally
 ```
 
-## Put it in Git
-
-```bash
-git init
-git add .
-git commit -m "Initial Hazirminds site"
-git branch -M main
-git remote add origin git@github.com:<your-org>/hazirminds-site.git
-git push -u origin main
-```
-
 ## Project structure
 
 ```
@@ -38,7 +27,8 @@ src/
   data/types.ts             Shared types
   styles/global.css         Design tokens, service colors and base styles
   pages/                    One file per route (index.astro = /)
-public/                     favicon, robots.txt
+api/lead.js                 Serverless function that emails booking form leads
+public/                     favicons, og.png, robots.txt, llms.txt, Search Console files
 ```
 
 ## Design tokens
@@ -70,21 +60,23 @@ Brand green (`--green`) stays for buttons, links, focus rings and selected state
 | /masjids, /masjids/faq | Masjids and Islamic centers |
 | /privacy, /terms, /ai-disclosure, /accessibility, /free-website-terms | Legal |
 
-## Deploy to AWS (S3 + CloudFront)
+## Deploy
 
-1. `npm run build`
-2. `aws s3 sync dist/ s3://<bucket> --delete`
-3. `aws cloudfront create-invalidation --distribution-id <id> --paths "/*"`
-4. In CloudFront, set the custom error response for 403/404 to `/404.html` with status 404.
-5. Because pages build as `/route/index.html`, add a CloudFront Function that appends `index.html` to directory requests.
+The site is hosted on Vercel. Pushing to `main` deploys it to https://hazirminds.ai.
 
-## Before launch
+## Booking form
 
-- [ ] Connect the discovery call form to its destination (email, CRM or scheduler) — see `src/pages/book-a-discovery-call.astro`
-- [ ] Add the analytics tools, then list them in the Privacy Policy (section 4)
-- [ ] Run the accessibility checklist and add any known limitations to /accessibility
-- [ ] Optionally self-host Inter, Fraunces and Material Symbols instead of Google Fonts
-- [ ] Add an Open Graph image at `public/og.png`
+The form on `/book-a-discovery-call` posts to `/api/lead` (`api/lead.js`), which sends the lead by email through [Resend](https://resend.com). Set these in Vercel → Project → Settings → Environment Variables:
+
+| Variable | Purpose |
+|---|---|
+| `RESEND_API_KEY` | Required; without it the endpoint returns 503 |
+| `LEAD_TO_EMAIL` | Where leads go (default contact@hazirminds.ai) |
+| `LEAD_FROM_EMAIL` | Verified sender (default is Resend's onboarding sender) |
+
+After sending, the visitor is told we'll email them to set a time. There is no scheduler yet.
+
+`api/lead.php` is the equivalent for PHP hosting and is excluded from Vercel builds.
 
 ## Interactive demos
 
@@ -96,11 +88,10 @@ The sample demos (assistant chat, workflow preview, pipeline, call walkthrough, 
 
 To change a demo's copy, edit its template or the data arrays in its logic file.
 
-## Pages
+## Open items
 
-All 25 pages from the approved designs are built: Home, Services, 5 AI service pages, 2 custom work pages, Industries, Security, Pricing, About, See it in action, FAQ, Book a Discovery Call, Masjids, Masjid FAQ, 5 legal pages and 404.
-
-## Known follow-ups
-
-- The booking form validates and walks through every step in the browser, but doesn't send anything yet. Wire the final submit in `src/components/demos/logic/BookingForm.js` to your email, CRM or scheduler (an AWS Lambda or a form service both work).
+- [ ] Add a scheduler (Calendly, Cal.com or a CRM calendar) after the booking form
+- [ ] Add analytics, then name the tools in the Privacy Policy (section 4)
+- [ ] Run the accessibility checklist and add any known limitations to /accessibility
+- [ ] Optionally self-host Inter, Fraunces and Material Symbols instead of Google Fonts
 - Pages converted from the designs keep their inline styles. Over time, move repeated patterns into the shared components in `src/components`.
