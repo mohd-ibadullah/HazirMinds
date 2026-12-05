@@ -123,7 +123,7 @@ export default class Component extends DCLogic {
       restart: () => this.setState({ step: 1, tried: false, sending: false, sendErr: '', sent: false, name: '', email: '', company: '', size: '', industry: '', solve: [], timeline: '', board: '', phone: '', notes: '', heard: '' }),
       hasErrors: n > 0,
       sending: s.sending,
-      submitLabel: s.sending ? 'Sending' : 'Choose a time',
+      submitLabel: s.sending ? 'Sending' : 'Send request',
       sendErr: s.sendErr,
       sendErrOn: !!s.sendErr,
       errorTitle: n === 1 ? 'One field needs your attention' : n + ' fields need your attention',
