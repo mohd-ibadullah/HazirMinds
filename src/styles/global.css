@@ -170,3 +170,10 @@ nav[aria-label="Breadcrumb"] a { display: inline-block; padding: 10px 0; }
   li[style*="display:flex"]:has(> [style*="border-radius:99"]) { flex-wrap: wrap; }
   li[style*="display:flex"]:has(> [style*="border-radius:99"]) > [style*="flex:1"] { flex-basis: 10rem !important; }
 }
+
+/* Reflow at 320px (WCAG 1.4.10): no sideways scroll */
+@media (max-width: 400px) {
+  main a[style*="white-space:nowrap"] { white-space: normal !important; height: auto !important; min-height: 52px; max-width: 100%; padding: 10px 20px !important; text-align: center; }
+  div[style*="display:flex"]:has(> span[style*="border-radius:999px"] ):has(> [style*="flex:1"]) { flex-wrap: wrap; }
+  div[style*="display:flex"]:has(> span[style*="border-radius:999px"]) > span[style*="flex:1"] { flex-basis: 8rem !important; }
+}

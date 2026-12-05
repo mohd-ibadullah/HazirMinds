@@ -51,19 +51,21 @@ import Icon from '../Icon.astro';
   </div>
 </section>
 <style>
-  .try-grid { display: grid; gap: 24px; align-items: start; }
+  .try-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
   @media (min-width: 1100px) { .try-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .est { grid-column: span 2; } }
   .seg { display: inline-flex; align-self: flex-start; padding: 4px; border-radius: 999px; background: var(--sand); gap: 4px; }
   .seg button { height: 40px; padding: 0 18px; border-radius: 999px; border: none; background: transparent; color: var(--muted); font-weight: 600; font-size: 15px; cursor: pointer; }
   .seg button[aria-selected='true'] { background: #fff; color: var(--green); box-shadow: 0 1px 3px rgba(26, 33, 31, .12); }
-  .inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--min), 1fr)); gap: 16px; align-items: end; }
-  .out { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; padding: 24px; border-radius: 12px; background: var(--cream); }
+  .inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min)), 1fr)); gap: 16px; align-items: end; }
+  .out { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px; padding: 24px; border-radius: 12px; background: var(--cream); }
   .out > div { display: flex; flex-direction: column; gap: 4px; }
   .ol { font-size: 15px; color: var(--muted); }
   .out b { font-weight: 700; font-size: clamp(36px, 4vw, 48px); line-height: 1.1; letter-spacing: -.02em; color: var(--green); }
   .formula { font: 13px/1.6 ui-monospace, Menlo, monospace; color: var(--muted); }
   .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; }
   .tlink { flex-direction: column; gap: 12px; padding: 32px; }
+  .seg { max-width: 100%; }
+  @media (max-width: 400px) { .est .seg button { padding: 0 12px; } .est .btn { max-width: 100%; white-space: normal; padding: 10px 20px !important; } }
   .tl-cta { font-weight: 600; color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
 </style>
 <script>
