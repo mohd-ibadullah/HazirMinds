@@ -29,7 +29,7 @@ export default class Component extends DCLogic {
     if (anyAi) terms.push({ icon: 'money_off', label: 'No setup fee for standard services', text: 'A setup fee applies only when customization is required.' });
     if (anyCustom) terms.push({ icon: 'tune', label: 'Custom work is quoted as a fixed price', text: 'After assessment and requirements gathering, before anything is built.' });
     if (anyUsage) terms.push({ icon: 'receipt_long', label: 'Usage billed at actual provider cost', text: 'Voice minutes, text and WhatsApp messages, and AI processing, with no markup.' });
-    if (anyAi) terms.push({ icon: 'web', label: 'Free static website', text: 'Included when you subscribe to at least one AI service. Terms apply.' });
+    if (anyAi) terms.push({ icon: 'web', label: 'Free static website', text: 'Included when you subscribe to at least one AI service. Hosting is charged separately. Terms apply.' });
     terms.push({ icon: 'database', label: 'Your data stays yours', text: 'You own your data and can export it if you leave.' });
     const solve = [...new Set(picks.map(p => p.solve))];
     const n = s.sel.length;

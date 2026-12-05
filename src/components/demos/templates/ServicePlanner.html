@@ -9,7 +9,7 @@
 <sc-for list="{{ aiOpts }}" as="o" hint-placeholder-count="4">
 <button type="button" aria-pressed="{{ o.sel }}" onClick="{{ o.go }}" style="display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:12px;border:{{ o.bd }};background:{{ o.bg }};color:#1A211F;text-align:left;font:400 16px Inter,sans-serif;cursor:pointer;transition:border-color .15s,background .15s" style-hover="border-color:#0F4C45" style-focus="outline:2px solid #1D6B60;outline-offset:2px"><span class="ms" aria-hidden="true" style="font-size:24px;color:{{ o.boxFg }}">{{ o.box }}</span><span class="ms" aria-hidden="true" style="font-size:22px;color:#0F4C45">{{ o.icon }}</span><span style="flex:1;font-weight:600">{{ o.name }}</span></button>
 </sc-for>
-<div style="display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:12px;border:1px dashed #8A8F8B"><span class="ms" aria-hidden="true" style="font-size:24px;color:#585E5A">lock</span><span class="ms" aria-hidden="true" style="font-size:22px;color:#5B3E9A">shield_lock</span><span style="flex:1;font-weight:600">Secure, Managed Infrastructure</span><span style="display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;background:#E3EDE9;color:#0F4C45;font-weight:600;font-size:13px">Always included</span></div>
+<div style="display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:12px;border:1px dashed #8A8F8B"><span class="ms" aria-hidden="true" style="font-size:24px;color:#585E5A">lock</span><span class="ms" aria-hidden="true" style="font-size:22px;color:#5B3E9A">shield_lock</span><span style="flex:1;font-weight:600">Secure, Managed Infrastructure</span><span style="display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;background:#E3EDE9;color:#0F4C45;font-weight:600;font-size:13px">Always part of it · hosting billed separately</span></div>
 </fieldset>
 <fieldset style="border:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:10px">
 <legend style="font-weight:600;font-size:15px;margin-bottom:12px">Custom work</legend>
@@ -29,7 +29,7 @@
 <p style="font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#585E5A">You picked</p>
 <ul style="list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px">
 <sc-for list="{{ picks }}" as="p" hint-placeholder-count="2"><li style="display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;background:{{ p.tBg }};color:{{ p.tFg }};font-weight:600;font-size:14px"><span class="ms" aria-hidden="true" style="font-size:18px">{{ p.icon }}</span>{{ p.name }}</li></sc-for>
-<li style="display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;border:1px solid #DED5C6;color:#2F3633;font-weight:600;font-size:14px"><span class="ms" aria-hidden="true" style="font-size:18px;color:#5B3E9A">shield_lock</span>Managed Infrastructure · included</li>
+<li style="display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;border:1px solid #DED5C6;color:#2F3633;font-weight:600;font-size:14px"><span class="ms" aria-hidden="true" style="font-size:18px;color:#5B3E9A">shield_lock</span>Managed Infrastructure · hosting billed separately</li>
 </ul>
 </div>
 <div style="display:flex;flex-direction:column">
