@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HazirMinds flyers</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; overflow: hidden; font-family: Inter, sans-serif; }
+  section { display: none; width: 1080px; height: 1350px; padding: 84px; flex-direction: column; }
+  section:target { display: flex; }
+  h1 { font-family: Fraunces, serif; font-weight: 600; letter-spacing: -.015em; line-height: 1.06; }
+  h1 em { font-weight: 500; }
+  p { font-size: 34px; line-height: 1.45; }
+  .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 26px; font-weight: 600; }
+  .logo { display: flex; align-items: center; gap: 12px; font-size: 36px; }
+  .logo b { letter-spacing: -.045em; }
+  .logo i { font-family: Fraunces, serif; font-weight: 500; margin-left: -12px; }
+  .logo svg rect { fill: currentColor; }
+  .logo svg rect.g { fill: #B9852F; }
+  .note { font-size: 19px; font-weight: 400; opacity: .75; margin-top: 22px; }
+
+  #night { background: #08211E; color: #FAF7F2; }
+  #night .time { font-size: 30px; letter-spacing: .18em; font-weight: 600; color: #D6A552; }
+  #night h1 { font-size: 112px; margin-top: 28px; }
+  #night h1 em { color: #D6A552; display: block; }
+  .call { margin-top: 64px; background: #FAF7F2; color: #1A211F; border-radius: 34px; padding: 40px 44px; }
+  .call small { display: block; font-size: 22px; font-weight: 600; color: #585E5A; margin-bottom: 18px; }
+  .call p { font-size: 31px; }
+  .call p + p { margin-top: 18px; padding: 20px 26px; background: #E3EDE9; border-radius: 20px; }
+  #night > p { margin-top: 44px; color: #DCE7E4; }
+
+  #hands { background: #F0EAE0; color: #1A211F; }
+  #hands h1 { font-size: 118px; margin-top: 150px; color: #0F4C45; }
+  #hands h1 em { display: block; color: #A23E1E; }
+  #hands > p { margin-top: 56px; max-width: 800px; font-size: 40px; }
+  .ring { margin-top: 70px; display: flex; align-items: center; gap: 26px; background: #fff; border-radius: 999px; padding: 24px 34px; align-self: flex-start; box-shadow: 0 18px 40px rgba(15,76,69,.14); font-size: 30px; font-weight: 600; }
+  .ring span { width: 74px; height: 74px; border-radius: 50%; background: #0F4C45; display: flex; align-items: center; justify-content: center; }
+  .ring svg { width: 38px; height: 38px; fill: none; stroke: #FAF7F2; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #hands .logo { color: #0F4C45; }
+
+  #web { background: #D6A552; color: #0B3A35; }
+  #web h1 { font-size: 132px; margin-top: 90px; }
+  #web h1 em { display: block; color: #FAF7F2; }
+  #web > p { margin-top: 40px; font-weight: 500; }
+  .page { margin-top: 56px; background: #FAF7F2; border-radius: 28px; padding: 36px 44px; }
+  .page ul { list-style: none; }
+  .page li { font-size: 32px; padding: 20px 0; display: flex; gap: 18px; }
+  .page li + li { border-top: 1px solid #DED5C6; }
+  .page li::before { content: '✓'; font-weight: 700; color: #B9852F; }
+  #web .logo svg rect.g { fill: #FAF7F2; }
+</style>
+</head>
+<body>
+
+<section id="night">
+  <div class="time">2:14 A.M.</div>
+  <h1>Your office is closed.<em>Your phone isn't.</em></h1>
+  <div class="call">
+    <small>Incoming call · after hours</small>
+    <p>“Our water heater stopped working. Can someone come Thursday morning?”</p>
+    <p>“I'm an AI assistant. I can book Thursday morning. What's your name and number?”</p>
+  </div>
+  <p>Wake up to a booked visit, not a missed call.</p>
+  <div class="foot">
+    <div class="logo"><svg viewBox="14 18 92 84" width="44" height="40"><rect x="14" y="18" width="14" height="84" rx="7"/><rect x="33.5" y="49" width="14" height="22" rx="7"/><rect class="g" x="53" y="38" width="14" height="44" rx="7"/><rect x="72.5" y="49" width="14" height="22" rx="7"/><rect x="92" y="18" width="14" height="84" rx="7"/></svg><b>Hazir</b><i>Minds</i></div>
+    <span>hazirminds.ai</span>
+  </div>
+  <div class="note">Example scenario. Appointments are booked within the rules you set.</div>
+</section>
+
+<section id="hands">
+  <h1>Hands full?<em>Phone ringing?</em></h1>
+  <p>You can't stop mid-job to answer. Your caller won't wait around either.</p>
+  <p>Let us pick up, take the details and book the time.</p>
+  <div class="ring"><span><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>Answered, day or night</div>
+  <div class="foot">
+    <div class="logo"><svg viewBox="14 18 92 84" width="44" height="40"><rect x="14" y="18" width="14" height="84" rx="7"/><rect x="33.5" y="49" width="14" height="22" rx="7"/><rect class="g" x="53" y="38" width="14" height="44" rx="7"/><rect x="72.5" y="49" width="14" height="22" rx="7"/><rect x="92" y="18" width="14" height="84" rx="7"/></svg><b>Hazir</b><i>Minds</i></div>
+    <span>919-924-7608</span>
+  </div>
+</section>
+
+<section id="web">
+  <div class="logo"><svg viewBox="14 18 92 84" width="44" height="40"><rect x="14" y="18" width="14" height="84" rx="7"/><rect x="33.5" y="49" width="14" height="22" rx="7"/><rect class="g" x="53" y="38" width="14" height="44" rx="7"/><rect x="72.5" y="49" width="14" height="22" rx="7"/><rect x="92" y="18" width="14" height="84" rx="7"/></svg><b>Hazir</b><i>Minds</i></div>
+  <h1>Need a website?<em>It's on us.</em></h1>
+  <p>Free with any one of our paid AI services.</p>
+  <div class="page">
+    <ul>
+      <li>Up to 5 pages</li>
+      <li>One round of changes</li>
+      <li>Your content and domain stay yours</li>
+      <li>Month to month, 30 days' notice to leave</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Book a free call</span><span>hazirminds.ai</span></div>
+  <div class="note">Static website. Hosted free while a paid AI service is active. Terms: hazirminds.ai/free-website-terms</div>
+</section>
+
+</body>
+</html>

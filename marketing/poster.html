@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HazirMinds poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; overflow: hidden; background: radial-gradient(120% 90% at 20% 0%, #12564e 0%, #0F4C45 40%, #0B3A35 100%); color: #FAF7F2; font-family: Inter, sans-serif; }
+  .frame { position: absolute; inset: 28px; border: 1.5px solid rgba(214,165,82,.55); border-radius: 6px; }
+  main { position: relative; height: 100%; padding: 70px 70px 62px; display: flex; flex-direction: column; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 14px; font-size: 38px; line-height: 1; }
+  .logo b { font-weight: 700; letter-spacing: -.045em; }
+  .logo i { font-family: Fraunces, serif; font-weight: 500; }
+  .eyebrow { font-size: 17px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #D6A552; margin-bottom: 16px; }
+  h1 { font-family: Fraunces, serif; font-weight: 600; font-size: 92px; line-height: 1.04; letter-spacing: -.015em; }
+  h1 em { display: block; font-weight: 500; color: #D6A552; }
+  .sub { font-size: 25px; line-height: 1.45; color: #DCE7E4; margin-top: 20px; max-width: 760px; text-wrap: balance; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { display: flex; align-items: center; gap: 20px; height: 138px; padding: 0 22px; background: #FAF7F2; color: #1A211F; border-radius: 18px; }
+  .tile { width: 72px; height: 72px; flex: none; border-radius: 18px; display: flex; align-items: center; justify-content: center; }
+  .tile svg { width: 40px; height: 40px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .card b { display: block; font-size: 21px; line-height: 1.25; letter-spacing: -.01em; margin-bottom: 6px; }
+  .card span { display: block; font-size: 17px; line-height: 1.35; color: #585E5A; }
+  .steps { display: flex; align-items: center; gap: 18px; font-size: 21px; font-weight: 600; }
+  .steps span { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+  .steps span::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #D6A552; }
+  .steps hr { flex: 1; border: 0; border-top: 1.5px solid rgba(214,165,82,.55); }
+  .trust { display: flex; justify-content: space-between; margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(250,247,242,.18); font-size: 18px; color: #DCE7E4; }
+  .trust span, .foot span { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+  .trust svg, .foot svg { width: 22px; height: 22px; fill: none; stroke: #D6A552; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .cta { background: #D6A552; color: #0B3A35; text-align: center; font-weight: 700; font-size: 31px; padding: 28px; border-radius: 999px; }
+  .foot { display: flex; justify-content: space-between; margin-top: 30px; font-size: 21px; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<main>
+  <div class="logo">
+    <svg viewBox="14 18 92 84" width="46" height="42">
+      <g fill="#FAF7F2"><rect x="14" y="18" width="14" height="84" rx="7"/><rect x="33.5" y="49" width="14" height="22" rx="7"/><rect x="72.5" y="49" width="14" height="22" rx="7"/><rect x="92" y="18" width="14" height="84" rx="7"/></g>
+      <rect x="53" y="38" width="14" height="44" rx="7" fill="#D6A552"/>
+    </svg>
+    <span><b>Hazir</b><i>Minds</i></span>
+  </div>
+
+  <div>
+    <p class="eyebrow">Your AI solutions partner</p>
+    <h1>More customers.<em>Less busywork.</em></h1>
+    <p class="sub">We design, build and manage the <span style="white-space:nowrap">right-sized</span> AI solution for your business.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="tile" style="background:#D5EDE3;color:#0F6B57"><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M14 7a3 3 0 0 1 3 3M14 3a7 7 0 0 1 7 7"/></svg></div>
+      <div><b>AI Receptionist</b><span>Every call answered, 24/7</span></div>
+    </div>
+    <div class="card">
+      <div class="tile" style="background:#DBE8F7;color:#2B5C8F"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9S14.500 18.500 12 21c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg></div>
+      <div><b>AI-Powered Website</b><span>Captures and qualifies visitors</span></div>
+    </div>
+    <div class="card">
+      <div class="tile" style="background:#FBE0D6;color:#A23E1E"><svg viewBox="0 0 24 24"><path d="M13 19H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6"/><path d="m3 7 9 6 9-6M15 18h7M19 15l3 3-3 3"/></svg></div>
+      <div><b>Automated Communications</b><span>Follow-up that never forgets</span></div>
+    </div>
+    <div class="card">
+      <div class="tile" style="background:#F8EACB;color:#8A5A00"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="9.500" y="4" width="5" height="11" rx="1.5"/><rect x="16" y="4" width="5" height="7" rx="1.5"/></svg></div>
+      <div><b>Client Pipeline &amp; Dashboard</b><span>Every lead, call and deal in one place</span></div>
+    </div>
+    <div class="card">
+      <div class="tile" style="background:#E6E0F5;color:#5B3E9A"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.500 8 8 9 4.500-1 8-4 8-9V6l-8-3z"/><rect x="8.500" y="11" width="7" height="5.500" rx="1"/><path d="M10 11V9.500a2 2 0 0 1 4 0V11"/></svg></div>
+      <div><b>Managed Infrastructure</b><span>Security, fully managed</span></div>
+    </div>
+    <div class="card">
+      <div class="tile" style="background:#E3EDE9;color:#0F4C45"><svg viewBox="0 0 24 24"><path d="m7 8-4 4 4 4M13 8l-2 8"/><rect x="15" y="6" width="7" height="12" rx="1.500"/><path d="M18 15.500h1"/></svg></div>
+      <div><b>Custom Software &amp; Apps</b><span>Built around how you work</span></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="steps"><span>Start small</span><hr><span>Prove the value</span><hr><span>Grow when it makes sense</span></div>
+    <div class="trust">
+      <span><svg viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg>Month-to-month terms</span>
+      <span><svg viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg>Your data stays yours</span>
+      <span><svg viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg>Serving the United States</span>
+    </div>
+  </div>
+
+  <div>
+    <div class="cta">Book a Free Discovery Call</div>
+    <div class="foot">
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>hazirminds.ai</span>
+      <span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@hazirminds.ai</span>
+      <span><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.500 1.500a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A14 14 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>919-924-7608</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

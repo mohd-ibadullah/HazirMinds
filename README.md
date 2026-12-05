@@ -91,7 +91,6 @@ To change a demo's copy, edit its template or the data arrays in its logic file.
 ## Open items
 
 - [ ] Add a scheduler (Calendly, Cal.com or a CRM calendar) after the booking form
-- [ ] Turn on Web Analytics in the Vercel project (the script is already in `Base.astro`)
 - [ ] Run the accessibility checklist and add any known limitations to /accessibility
 - [ ] Optionally self-host Inter, Fraunces and Material Symbols instead of Google Fonts
 - Pages converted from the designs keep their inline styles. Over time, move repeated patterns into the shared components in `src/components`.
